@@ -9,7 +9,7 @@ public class GBC extends GridBagConstraints{
         insets = new Insets(5, 5, 5, 5);
     }
 
-     public GBC span(int width, int height) {
+    public GBC span(int width, int height) {
         gridwidth = width;
         gridheight = height;
         return this;
